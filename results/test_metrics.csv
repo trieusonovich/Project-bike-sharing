@@ -1,0 +1,7 @@
+model,MAE,RMSE,R2,MAE_pct_of_mean
+Baseline: training mean,174.631,231.891,-0.108,71.067
+Baseline: mean by hour x working day,101.851,145.35,0.565,41.449
+"Random Forest, first version (no year)",89.554,127.462,0.665,36.444
+"Random Forest + year (tuned, TimeSeriesSplit)",53.424,79.886,0.868,21.741
+"Random Forest, same settings without year",87.954,125.099,0.678,35.794
+Gradient boosting + year (HistGradientBoosting),46.71,70.7,0.897,19.009
